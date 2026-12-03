@@ -8,6 +8,8 @@
 </head>
 
 <body>
+
+  <!-- Navigation Bar -->
   <nav class="navbar navbar-expand-lg navbar-light"
        style="background-color:darkturquoise; height: 1in;">
     <div class="container-fluid">
@@ -24,77 +26,156 @@
 
       <div class="collapse navbar-collapse" id="navbarText">
         <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
           <li class="nav-item">
             <a class="nav-link" style="font-size: larger;"
                href="/">Home</a>
           </li>
+
           <li class="nav-item">
             <a class="nav-link active" style="font-size: larger;"
                href="/about">About Us</a>
           </li>
+
           <li class="nav-item">
             <a class="nav-link" style="font-size: larger;"
                href="/contact">Contact Us</a>
           </li>
+
         </ul>
       </div>
     </div>
   </nav>
 
+  <!-- About Us Section -->
   <div class="card"
        style="width: 80%; margin: auto; margin-top: 5%;">
 
-    <div class="banner" name="about-header">
+    <div class="banner" name="about-header"
+         style="padding: 30px; text-align: center;">
+
       <h1>About Us</h1>
+
       <p>
-        Our car dealership platform helps customers explore
-        dealerships, discover vehicles, and share reviews about
-        their car-buying experiences.
+        Welcome to our Dealership Platform! We are dedicated to
+        helping customers find the right vehicles through a simple
+        and reliable car-buying experience. Our platform allows
+        customers to explore different car dealerships, discover
+        available vehicles, compare options, and read reviews from
+        other customers. Our goal is to provide transparent
+        information, excellent customer support, and a trusted
+        platform that makes choosing your next vehicle easier.
       </p>
-    </div>
-
-    <div style="display: flex; flex-direction: row; margin: auto;">
-
-      <div class="card" style="width: 30%;">
-        <img class="card-img-top" src="/static/person.png"
-             alt="Team member">
-        <div class="card-body">
-          <p class="title">Person1</p>
-          <p>Person1 Title</p>
-          <p class="card-text">
-            Some text that explains the person1 in about 2 short sentences
-          </p>
-          <p>person1@example.com</p>
-        </div>
-      </div>
-
-      <div class="card" style="width: 30%;">
-        <img class="card-img-top" src="/static/person.png"
-             alt="Team member">
-        <div class="card-body">
-          <p class="title">Person2</p>
-          <p>Person2 Title</p>
-          <p class="card-text">
-            Some text that explains the person2 in about 2 short sentences
-          </p>
-          <p>person2@example.com</p>
-        </div>
-      </div>
-
-      <div class="card" style="width: 30%;">
-        <img class="card-img-top" src="/static/person.png"
-             alt="Team member">
-        <div class="card-body">
-          <p class="title">Person3</p>
-          <p>Person3 Title</p>
-          <p class="card-text">
-            Some text that explains the person3 in about 2 short sentences
-          </p>
-          <p>person3@example.com</p>
-        </div>
-      </div>
 
     </div>
+
+    <!-- Our Team Section -->
+    <h2 style="text-align: center; margin: 25px;">
+      Meet Our Team
+    </h2>
+
+    <div style="display: flex; flex-direction: row;
+                justify-content: space-around;
+                flex-wrap: wrap; margin: auto; gap: 15px;
+                padding: 15px;">
+
+      <!-- Team Member 1 -->
+      <div class="card" style="width: 30%; min-width: 220px;">
+
+        <img class="card-img-top"
+             src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=500"
+             alt="Alex Morgan - Dealership Manager"
+             style="height: 220px; object-fit: cover;">
+
+        <div class="card-body">
+
+          <p class="title">
+            <strong>Alex Morgan</strong>
+          </p>
+
+          <p>Dealership Manager</p>
+
+          <p class="card-text">
+            Alex manages dealership operations and leads the team
+            to provide customers with a smooth vehicle-buying
+            experience. He focuses on service quality and customer
+            satisfaction.
+          </p>
+
+          <p>
+            <a href="mailto:alex.morgan@example.com">
+              alex.morgan@example.com
+            </a>
+          </p>
+
+        </div>
+      </div>
+
+      <!-- Team Member 2 -->
+      <div class="card" style="width: 30%; min-width: 220px;">
+
+        <img class="card-img-top"
+             src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=500"
+             alt="Sarah Johnson - Sales Consultant"
+             style="height: 220px; object-fit: cover;">
+
+        <div class="card-body">
+
+          <p class="title">
+            <strong>Sarah Johnson</strong>
+          </p>
+
+          <p>Senior Sales Consultant</p>
+
+          <p class="card-text">
+            Sarah assists customers in exploring vehicles and
+            comparing available options. She helps buyers make
+            informed decisions based on their needs and budget.
+          </p>
+
+          <p>
+            <a href="mailto:sarah.johnson@example.com">
+              sarah.johnson@example.com
+            </a>
+          </p>
+
+        </div>
+      </div>
+
+      <!-- Team Member 3 -->
+      <div class="card" style="width: 30%; min-width: 220px;">
+
+        <img class="card-img-top"
+             src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=500"
+             alt="David Wilson - Customer Support Specialist"
+             style="height: 220px; object-fit: cover;">
+
+        <div class="card-body">
+
+          <p class="title">
+            <strong>David Wilson</strong>
+          </p>
+
+          <p>Customer Support Specialist</p>
+
+          <p class="card-text">
+            David handles customer enquiries and provides support
+            throughout the vehicle-buying journey. He is committed
+            to resolving customer concerns and improving their
+            overall experience.
+          </p>
+
+          <p>
+            <a href="mailto:david.wilson@example.com">
+              david.wilson@example.com
+            </a>
+          </p>
+
+        </div>
+      </div>
+
+    </div>
+
   </div>
 
 </body>
