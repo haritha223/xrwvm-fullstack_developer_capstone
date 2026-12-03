@@ -4,49 +4,137 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us</title>
+    <title>Contact Us - Dealerships</title>
 
     <link rel="stylesheet" href="/static/style.css">
     <link rel="stylesheet" href="/static/bootstrap.min.css">
 </head>
 
 <body>
+
+    <!-- Navigation Bar -->
     <nav class="navbar navbar-expand-lg navbar-light"
          style="background-color: darkturquoise;">
         <div class="container-fluid">
+
             <h2>Dealerships</h2>
+
             <ul class="navbar-nav">
                 <li class="nav-item">
                     <a class="nav-link" href="/">Home</a>
                 </li>
+
                 <li class="nav-item">
                     <a class="nav-link" href="/about">About Us</a>
                 </li>
+
                 <li class="nav-item">
                     <a class="nav-link active" href="/contact">Contact Us</a>
                 </li>
             </ul>
+
         </div>
     </nav>
 
+    <!-- Contact Us Section -->
     <div class="container mt-5">
-        <h1>Contact Us</h1>
 
-        <p>
-            We would love to hear from you. Please contact us
-            using the information below.
+        <h1 class="text-center">Contact Us</h1>
+
+        <p class="text-center">
+            We would love to hear from you. Our dealership team
+            is always ready to help you with vehicle enquiries,
+            dealership information, and customer support.
+            Contact us using the details below.
         </p>
 
-        <div class="card p-4">
-            <h3>Our Address</h3>
-            <p>123 Main Street, City, Country</p>
+        <div class="row mt-4">
 
-            <h3>Phone</h3>
-            <p>+1 123-456-7890</p>
+            <!-- Address -->
+            <div class="col-md-4 mb-4">
 
-            <h3>Email</h3>
-            <p>contact@example.com</p>
+                <div class="card h-100">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600"
+                        class="card-img-top"
+                        alt="Dealership office building"
+                        style="height: 200px; object-fit: cover;">
+
+                    <div class="card-body text-center">
+
+                        <h3>Our Address</h3>
+
+                        <p>
+                            123 Main Street,<br>
+                            City, Country
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="col-md-4 mb-4">
+
+                <div class="card h-100">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=600"
+                        class="card-img-top"
+                        alt="Customer support team"
+                        style="height: 200px; object-fit: cover;">
+
+                    <div class="card-body text-center">
+
+                        <h3>Phone</h3>
+
+                        <p>
+                            +1 123-456-7890
+                        </p>
+
+                        <p>
+                            <a href="tel:+11234567890">
+                                Call Us
+                            </a>
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Email -->
+            <div class="col-md-4 mb-4">
+
+                <div class="card h-100">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=600"
+                        class="card-img-top"
+                        alt="Office workspace for customer enquiries"
+                        style="height: 200px; object-fit: cover;">
+
+                    <div class="card-body text-center">
+
+                        <h3>Email</h3>
+
+                        <p>
+                            contact@example.com
+                        </p>
+
+                        <p>
+                            <a href="mailto:contact@example.com">
+                                Send Email
+                            </a>
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
         </div>
+
     </div>
+
 </body>
 </html>
